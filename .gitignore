@@ -1,0 +1,17 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*service-account*.json
+
+# Virtual environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local ADK session history
+.adk/
+
+# Editor settings
+.vscode/
